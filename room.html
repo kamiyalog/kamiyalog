@@ -1,27 +1,28 @@
-<h1>...</h1>
+<!DOCTYPE html>
+<html>
+<head>
+  <title>room</title>
+</head>
+<body style="background:black; color:white;">
 
-<div onclick="openFile('pc')">PC</div>
-<div onclick="openFile('memo')">メモ</div>
-<div onclick="openFile('photo')">写真</div>
+<h1>　　　</h1>
 
-<div id="content"></div>
+<p>ここに来たんだね。</p>
 
-<script>
-function openFile(type) {
-  let text = "";
+<p>でもまだ見えてない。</p>
 
-  if(type === "pc") {
-    text = "log_1.txt<br>log_2.txt<br>time_record.txt";
-  }
+<br>
 
-  if(type === "memo") {
-    text = "みえない ている るすじゃない";
-  }
+<p style="color:black;">
+  419 72 65 79 20 61 72 65 20 77 61 74 63 68 69 6e 67
+</p>
 
-  if(type === "photo") {
-    text = "<img src='img/photo1.jpg'>";
-  }
+<br>
 
-  document.getElementById("content").innerHTML = text;
-}
-</script>
+<p>ヒント：数字を読め</p>
+
+<!-- 正解者だけ進める -->
+<a href="back_room.html">奥へ</a>
+
+</body>
+</html>
