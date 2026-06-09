@@ -1,0 +1,14 @@
+body {
+  background-color: #111;
+  color: #ddd;
+  font-family: sans-serif;
+}
+
+a {
+  color: #aaa;
+}
+
+.hidden-link {
+  color: #111; /* 背景と同じ */
+  cursor: pointer;
+}

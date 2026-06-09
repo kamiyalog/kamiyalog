@@ -1,0 +1,27 @@
+<h1>...</h1>
+
+<div onclick="openFile('pc')">PC</div>
+<div onclick="openFile('memo')">メモ</div>
+<div onclick="openFile('photo')">写真</div>
+
+<div id="content"></div>
+
+<script>
+function openFile(type) {
+  let text = "";
+
+  if(type === "pc") {
+    text = "log_1.txt<br>log_2.txt<br>time_record.txt";
+  }
+
+  if(type === "memo") {
+    text = "みえない ている るすじゃない";
+  }
+
+  if(type === "photo") {
+    text = "<img src='img/photo1.jpg'>";
+  }
+
+  document.getElementById("content").innerHTML = text;
+}
+</script>
